@@ -13,9 +13,10 @@
 <style>
 body{margin:0}
 a{color:#1c1c1c}a:hover{color:#000000}
+@media (max-width: 760px){.board-side{order:-1}}
 </style>
 </helmet>
-<div data-theme="{{theme}}" style="min-height: 1120px; background: var(--surface); color: var(--ink); font-family: var(--font-sans)">
+<div data-theme="{{theme}}" style="min-height: 1380px; background: var(--surface); color: var(--ink); font-family: var(--font-sans)">
 <header style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-8); background: var(--surface-raised); border-bottom: 1px solid var(--border)">
 <span style="font: 700 19px/26px var(--font-sans)">PhoenixEvent</span>
 <span style="display: inline-flex; align-items: center; gap: var(--space-1); font: 400 14px/20px var(--font-sans); color: var(--ink-muted)"><svg class="pe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="1"></rect><path d="M9 8h2M13 8h2M9 12h2M13 12h2M10 20v-4h4v4"></path></svg>Lincoln Elementary PTA</span>
@@ -46,10 +47,10 @@ a{color:#1c1c1c}a:hover{color:#000000}
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding: var(--space-3) 0; border-top: 1px solid var(--border)"><div style="flex: 1 1 220px; display: flex; flex-direction: column"><span style="font: 600 16px/24px var(--font-sans)">[MEMBER NAME]</span><span style="font: 400 14px/20px var(--font-sans); color: var(--ink-muted)">Board Member</span></div></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding: var(--space-3) 0; border-top: 1px solid var(--border)"><div style="flex: 1 1 220px; display: flex; flex-direction: column"><span style="font: 600 16px/24px var(--font-sans)">[MEMBER NAME]</span><span style="font: 400 14px/20px var(--font-sans); color: var(--ink-muted)">Board Member</span></div></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding: var(--space-3) 0; border-top: 1px solid var(--border)"><div style="flex: 1 1 220px; display: flex; flex-direction: column"><span style="font: 600 16px/24px var(--font-sans)">[MEMBER NAME]</span><span style="font: 400 14px/20px var(--font-sans); color: var(--ink-muted)">Board Member</span></div></div>
-<p style="margin: 0; font: 400 14px/20px var(--font-sans)">Appointing a person to the board makes them a participant of Valentine Dance.</p>
 <p style="margin: 0; font: 400 14px/20px var(--font-sans); color: var(--ink-muted)">Organization Leadership acts for the Organization here.</p>
 </section>
-<aside class="pe-card" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: var(--space-3)">
+<aside class="board-side" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: var(--space-6)">
+<section class="pe-card" style="display: flex; flex-direction: column; gap: var(--space-3)">
 <h2 style="margin: 0; font: 600 19px/26px var(--font-sans)">Chair</h2>
 <div><span class="pe-badge pe-badge--neutral"><svg class="pe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>No chair yet</span></div>
 <p style="margin: 0; font: 400 16px/24px var(--font-sans)">The board members choose the chair from among themselves.</p>
@@ -57,12 +58,19 @@ a{color:#1c1c1c}a:hover{color:#000000}
 <div><a class="pe-btn pe-btn--secondary" href="SetupBoard.dc.html">Record the board's choice</a></div>
 <p style="margin: 0; font: 400 14px/20px var(--font-sans); color: var(--ink-muted)">The board members agree on their chair among themselves. Organization Leadership records the choice here. The choice may be recorded before every seat is filled.</p>
 <p style="margin: 0; font: 400 14px/20px var(--font-sans); color: var(--ink-muted)">[While the event has no chair, who decides station join requests that fall to the Event Board Chair is an open decision]</p>
+</section>
+<section class="pe-card" style="display: flex; flex-direction: column; gap: var(--space-3)">
+<div style="position: relative; display: flex; align-items: center; gap: var(--space-2)"><h2 style="margin: 0; font: 600 19px/26px var(--font-sans)">Deputy Board Chair</h2><button type="button" aria-label="About the Deputy Board Chair" aria-expanded="false" style="display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 1.5px solid var(--ink-muted); border-radius: 50%; background: transparent; color: var(--ink-muted); font: italic 700 14px/1 Georgia, 'Times New Roman', serif">i</button><span role="note" hidden style="position: absolute; z-index: 10; top: calc(100% + var(--space-2)); left: 0; right: 0; padding: var(--space-3); background: var(--surface-raised); border: 1px solid var(--border-strong); border-radius: var(--radius-md); box-shadow: var(--shadow-overlay); color: var(--ink); font: 400 14px/20px var(--font-sans)">The Deputy Board Chair serves in the place of the Event Chair when the Event Chair cannot serve. The Event Board elects the Deputy from among the Board Members; electing the Deputy is the first order of business at the board's initial meeting.</span></div>
+<div><span class="pe-badge pe-badge--neutral"><svg class="pe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Not yet elected</span></div>
+<div class="pe-field"><label class="pe-field__label" for="deputy-choice">The board's election</label><select class="pe-input" id="deputy-choice" name="deputy-choice"><option>Choose a Board Member</option><option>[MEMBER NAME]</option><option>[MEMBER NAME]</option><option>[MEMBER NAME]</option></select></div>
+<div><a class="pe-btn pe-btn--secondary" href="#">Record the board's election</a></div>
+</section>
 </aside>
 </div>
 </main>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["greystone","sunbeam","moonshadow"],"default":"greystone"},"$preview":{"width":1280,"height":1120}}'>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["greystone","sunbeam","moonshadow"],"default":"greystone"},"$preview":{"width":1280,"height":1380}}'>
 class Component extends DCLogic {
 renderVals() {
 return { theme: this.props.theme ?? 'greystone' };

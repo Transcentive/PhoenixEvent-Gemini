@@ -108,6 +108,7 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 .rm .phase dt{font-weight:600}
 .rm .phase dd{margin:0}
 .rm .pill{display:inline-flex;align-self:flex-start;padding:1px 10px;border-radius:999px;font:600 13px/20px var(--sans);border:1px solid currentColor}
+.rm .pill.done{background:var(--done);color:var(--on-done);border-color:var(--done)}
 .rm .pill.doing{background:var(--doing);color:var(--doing-ink)}
 .rm .pill.todo{color:var(--muted)}
 .rm .added{background:var(--sunken);border:1px solid var(--edge);border-radius:8px;padding:10px 12px}
@@ -118,14 +119,14 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 <header style="display:flex;flex-direction:column;gap:12px">
 <h2 style="border:0;margin:0;font:700 32px/1.1 var(--sans)">PhoenixEvent roadmap</h2>
 <p class="lede">The order of work for the new application, from the requirements baseline 0.1 and specification 0.75. This page shows the order and what each phase depends on. The baseline assigns no dates or durations until the architecture, staffing and release scope are known, so the timeline shows sequence only.</p>
-<p class="note">Status as of October 10, 2026: the design system and 59 wireframe screens are complete. The first release is scoped, and the six decisions it needs are settled. A review found four more to settle before Phase 1 starts, and all four are now settled. Of five to settle before their features are built, three are settled, the lookup on screen A1 is proposed, and the limit on participants is partly open (specification 16B.4). No code exists yet.</p>
+<p class="note">Status as of December 11, 2026: the design system and 62 wireframe screens are complete. Phase 1 is complete. The first-release features of Phase 2 are built and tested by the owner. Phase 3 is in progress: events, event boards, stations, registration and invitations are built. From Phase 4, the three themes are built. PhoenixEvent has been live on the shared droplet with test data since December 1, 2026. <code>STATUS.md</code> in the repository holds the current status.</p>
 </header>
 
 <section aria-labelledby="h-timeline">
 <h2 id="h-timeline">Timeline</h2>
 <figure>
 <div class="scroll">
-<svg viewBox="0 0 1160 236" role="img" aria-label="Timeline with a design lane and a build lane. Design system, wireframes and governance screens G1 to G5 are complete. The governance screens feed Phase 3. In the build lane, Phase 0 is in progress and Phases 1 to 7 follow in order.">
+<svg viewBox="0 0 1160 236" role="img" aria-label="Timeline with a design lane and a build lane. Design system, wireframes and governance screens G1 to G5 are complete. The governance screens feed Phase 3. In the build lane, Phase 1 is complete, Phases 0, 2, 3 and 4 are in progress, and Phases 5 to 7 are yet to start.">
 <defs><marker id="ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"></path></marker></defs>
 <text class="t-lane" x="0" y="64">Design</text>
 <text class="t-lane" x="0" y="178">Build</text>
@@ -134,7 +135,7 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 <text class="t-sub on-done" x="220" y="74" text-anchor="middle">3 themes, 9 components</text>
 <rect class="b-done" x="340" y="36" width="300" height="48" rx="8"></rect>
 <text class="t-name on-done" x="490" y="57" text-anchor="middle">Wireframes</text>
-<text class="t-sub on-done" x="490" y="74" text-anchor="middle">54 screens on 9 pages</text>
+<text class="t-sub on-done" x="490" y="74" text-anchor="middle">57 screens on 9 pages</text>
 <rect class="b-done" x="650" y="36" width="250" height="48" rx="8"></rect>
 <text class="t-name on-done" x="775" y="57" text-anchor="middle">Governance screens</text>
 <text class="t-sub on-done" x="775" y="74" text-anchor="middle">G1 to G5, 5 screens</text>
@@ -144,18 +145,18 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 <rect class="b-doing" x="110" y="146" width="124" height="56" rx="8"></rect>
 <text class="t-name on-doing" x="172" y="170" text-anchor="middle">Phase 0</text>
 <text class="t-sub on-doing" x="172" y="188" text-anchor="middle">Decisions</text>
-<rect class="b-todo" x="240" y="146" width="124" height="56" rx="8"></rect>
-<text class="t-name" x="302" y="170" text-anchor="middle">Phase 1</text>
-<text class="t-sub" x="302" y="188" text-anchor="middle">Foundation</text>
-<rect class="b-todo" x="370" y="146" width="124" height="56" rx="8"></rect>
-<text class="t-name" x="432" y="170" text-anchor="middle">Phase 2</text>
-<text class="t-sub" x="432" y="188" text-anchor="middle">Accounts, roles</text>
-<rect class="b-todo" x="500" y="146" width="124" height="56" rx="8"></rect>
-<text class="t-name" x="562" y="170" text-anchor="middle">Phase 3</text>
-<text class="t-sub" x="562" y="188" text-anchor="middle">Events, stations</text>
-<rect class="b-todo" x="630" y="146" width="124" height="56" rx="8"></rect>
-<text class="t-name" x="692" y="170" text-anchor="middle">Phase 4</text>
-<text class="t-sub" x="692" y="188" text-anchor="middle">Public, media</text>
+<rect class="b-done" x="240" y="146" width="124" height="56" rx="8"></rect>
+<text class="t-name on-done" x="302" y="170" text-anchor="middle">Phase 1</text>
+<text class="t-sub on-done" x="302" y="188" text-anchor="middle">Foundation</text>
+<rect class="b-doing" x="370" y="146" width="124" height="56" rx="8"></rect>
+<text class="t-name on-doing" x="432" y="170" text-anchor="middle">Phase 2</text>
+<text class="t-sub on-doing" x="432" y="188" text-anchor="middle">Accounts, roles</text>
+<rect class="b-doing" x="500" y="146" width="124" height="56" rx="8"></rect>
+<text class="t-name on-doing" x="562" y="170" text-anchor="middle">Phase 3</text>
+<text class="t-sub on-doing" x="562" y="188" text-anchor="middle">Events, stations</text>
+<rect class="b-doing" x="630" y="146" width="124" height="56" rx="8"></rect>
+<text class="t-name on-doing" x="692" y="170" text-anchor="middle">Phase 4</text>
+<text class="t-sub on-doing" x="692" y="188" text-anchor="middle">Public, media</text>
 <rect class="b-todo" x="760" y="146" width="124" height="56" rx="8"></rect>
 <text class="t-name" x="822" y="170" text-anchor="middle">Phase 5</text>
 <text class="t-sub" x="822" y="188" text-anchor="middle">Billing</text>
@@ -169,7 +170,7 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 </svg>
 </div>
 <div class="legend"><span><i class="sw done"></i>Complete</span><span><i class="sw doing"></i>In progress</span><span><i class="sw todo"></i>Yet to start</span></div>
-<figcaption>The design lane feeds the build lane. All 59 screens are drawn, including the five governance screens for event creation rules and proposals, the three screens for joining a station by approval, the three support access screens, the two screens for forming an event board, and the screen where a station's members vote in a chair.</figcaption>
+<figcaption>The design lane feeds the build lane. All 62 screens are drawn, including the five governance screens for event creation rules and proposals, the three screens for joining a station by approval, the three support access screens, the two screens for forming an event board, and the screen where a station's members vote in a chair.</figcaption>
 </figure>
 </section>
 
@@ -187,18 +188,18 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 <rect class="b-doing" x="20" y="110" width="120" height="56" rx="8"></rect>
 <text class="t-name on-doing" x="80" y="134" text-anchor="middle">Phase 0</text>
 <text class="t-sub on-doing" x="80" y="152" text-anchor="middle">Decisions</text>
-<rect class="b-todo" x="220" y="110" width="120" height="56" rx="8"></rect>
-<text class="t-name" x="280" y="134" text-anchor="middle">Phase 1</text>
-<text class="t-sub" x="280" y="152" text-anchor="middle">Foundation</text>
-<rect class="b-todo" x="420" y="110" width="120" height="56" rx="8"></rect>
-<text class="t-name" x="480" y="134" text-anchor="middle">Phase 2</text>
-<text class="t-sub" x="480" y="152" text-anchor="middle">Accounts, roles</text>
-<rect class="b-todo" x="620" y="110" width="120" height="56" rx="8"></rect>
-<text class="t-name" x="680" y="134" text-anchor="middle">Phase 3</text>
-<text class="t-sub" x="680" y="152" text-anchor="middle">Events, stations</text>
-<rect class="b-todo" x="820" y="110" width="120" height="56" rx="8"></rect>
-<text class="t-name" x="880" y="134" text-anchor="middle">Phase 4</text>
-<text class="t-sub" x="880" y="152" text-anchor="middle">Public, media</text>
+<rect class="b-done" x="220" y="110" width="120" height="56" rx="8"></rect>
+<text class="t-name on-done" x="280" y="134" text-anchor="middle">Phase 1</text>
+<text class="t-sub on-done" x="280" y="152" text-anchor="middle">Foundation</text>
+<rect class="b-doing" x="420" y="110" width="120" height="56" rx="8"></rect>
+<text class="t-name on-doing" x="480" y="134" text-anchor="middle">Phase 2</text>
+<text class="t-sub on-doing" x="480" y="152" text-anchor="middle">Accounts, roles</text>
+<rect class="b-doing" x="620" y="110" width="120" height="56" rx="8"></rect>
+<text class="t-name on-doing" x="680" y="134" text-anchor="middle">Phase 3</text>
+<text class="t-sub on-doing" x="680" y="152" text-anchor="middle">Events, stations</text>
+<rect class="b-doing" x="820" y="110" width="120" height="56" rx="8"></rect>
+<text class="t-name on-doing" x="880" y="134" text-anchor="middle">Phase 4</text>
+<text class="t-sub on-doing" x="880" y="152" text-anchor="middle">Public, media</text>
 <rect class="b-todo" x="1020" y="110" width="120" height="56" rx="8"></rect>
 <text class="t-name" x="1080" y="134" text-anchor="middle">Phase 7</text>
 <text class="t-sub" x="1080" y="152" text-anchor="middle">Release</text>
@@ -255,12 +256,12 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 <div class="charts">
 <div class="chart">
 <h3>Wireframe screens by page</h3>
-<p>59 screens are complete across 10 pages.</p>
-<div class="bars" role="img" aria-label="Screens per page: Registration 9, Event setup 9, Accounts 7, Organization 7, Dialogs 7, Communication 5, States 5, Governance 5, Billing 3, Chat 2.">
+<p>62 screens are complete across 10 pages.</p>
+<div class="bars" role="img" aria-label="Screens per page: Registration 9, Event setup 9, Accounts 9, Organization 8, Dialogs 7, Communication 5, States 5, Governance 5, Billing 3, Chat 2.">
 <div>Registration</div><div class="track" title="Registration: 9 screens"><div class="bar" style="width:100.0%"></div></div><div class="v">9</div>
 <div>Event setup</div><div class="track" title="Event setup: 9 screens"><div class="bar" style="width:100.0%"></div></div><div class="v">9</div>
-<div>Accounts</div><div class="track" title="Accounts: 7 screens"><div class="bar" style="width:77.8%"></div></div><div class="v">7</div>
-<div>Organization</div><div class="track" title="Organization: 7 screens"><div class="bar" style="width:77.8%"></div></div><div class="v">7</div>
+<div>Accounts</div><div class="track" title="Accounts: 9 screens"><div class="bar" style="width:100.0%"></div></div><div class="v">9</div>
+<div>Organization</div><div class="track" title="Organization: 8 screens"><div class="bar" style="width:88.9%"></div></div><div class="v">8</div>
 <div>Dialogs</div><div class="track" title="Dialogs: 7 screens"><div class="bar" style="width:77.8%"></div></div><div class="v">7</div>
 <div>Communication</div><div class="track" title="Communication: 5 screens"><div class="bar" style="width:55.6%"></div></div><div class="v">5</div>
 <div>States</div><div class="track" title="States: 5 screens"><div class="bar" style="width:55.6%"></div></div><div class="v">5</div>
@@ -301,23 +302,23 @@ figcaption{font-size:.9em;color:#4a5a70;margin-top:.4em}
 <div><dt>Leaves when</dt><dd>The architecture and every outstanding assumption have been reviewed, with each proposal either confirmed or still marked as a proposal.</dd></div></dl>
 <div class="added note">Recorded October 5 to 10, 2026. The first release is scoped: 10 of 21 features, on 33 of the 59 screens (section 16B). The six decisions it needs are settled. The stack is The Mighty Queue's (section 2A), with the design system's own stylesheet in place of Bootstrap. The repository is github.com/Transcentive/PhoenixEvent, and no Drupal data is used. Held for later: how one organization per browser holds at an organization's own address, and moving to a supported Node.js version. Settled before Phase 1: sign-in and deployment (2A.3), a separate account at each organization's address, usernames unique within an organization, and the Event Administrator as an organization setting.</div></article>
 
-<article class="phase"><span class="k">Phase 1</span><h3>Repository and development foundation</h3><span class="pill todo">Yet to start</span>
+<article class="phase"><span class="k">Phase 1</span><h3>Repository and development foundation</h3><span class="pill done">Complete</span>
 <dl><div><dt>Delivers</dt><dd>The new repository with a modular Go and React structure, PostgreSQL migrations, typed database access, automated checks, configuration handling, first deployment notes, an email adapter and a file storage interface.</dd></div>
 <div><dt>Leaves when</dt><dd>A repeatable setup on a plain Linux host works, the API and frontend build, migrations run, and health checks pass.</dd></div></dl></article>
 
-<article class="phase"><span class="k">Phase 2</span><h3>Accounts, organization context, and roles</h3><span class="pill todo">Yet to start</span>
+<article class="phase"><span class="k">Phase 2</span><h3>Accounts, organization context, and roles</h3><span class="pill doing">In progress</span>
 <dl><div><dt>Delivers</dt><dd>Accounts, username and email rules, email confirmation and password reset, login and logout, memberships, scoped permissions, and one active organization per session.</dd></div>
 <div><dt>Leaves when</dt><dd>Access across organizations is refused in the API, the screens, files and session changes, and the login flows work against a test email service.</dd></div>
 <div><dt>Wireframes</dt><dd>Accounts (A1 to A7), Organization (O1 to O7), States E1 to E3, Dialogs D5 and D6</dd></div></dl>
 <div class="added note">Added: bodies and their members, and the five permissions for creating and approving events.</div></article>
 
-<article class="phase"><span class="k">Phase 3</span><h3>Events, boards, stations, and registration</h3><span class="pill todo">Yet to start</span>
+<article class="phase"><span class="k">Phase 3</span><h3>Events, boards, stations, and registration</h3><span class="pill doing">In progress</span>
 <dl><div><dt>Delivers</dt><dd>Events and their boards, role titles, chairs, capacities, registrations, station assignments, registration policies, optional waiting lists, and the organization's own terms for events and stations.</dd></div>
 <div><dt>Leaves when</dt><dd>A realistic event can be set up and registered for, capacity holds when many people act at once, and waiting list governance is enforced.</dd></div>
 <div><dt>Wireframes</dt><dd>Registration (1 to 9), Event setup (S1 to S9), Dialogs D1 to D4, Governance (G1 to G5)</dd></div></dl>
 <div class="added note">Added, before events themselves: event creation rules, proposals, and approvals.</div></article>
 
-<article class="phase"><span class="k">Phase 4</span><h3>Public pages, announcements, media, and themes</h3><span class="pill todo">Yet to start</span>
+<article class="phase"><span class="k">Phase 4</span><h3>Public pages, announcements, media, and themes</h3><span class="pill doing">In progress</span>
 <dl><div><dt>Delivers</dt><dd>Public event pages that search engines can find, attachments, announcements at organization, event and station level, the warning before leaving the site, uploaded and embedded video, and the three themes.</dd></div>
 <div><dt>Leaves when</dt><dd>Public and private behavior, downloads, outside links and accessibility are checked against the agreed limits.</dd></div>
 <div><dt>Wireframes</dt><dd>Communication (C1 to C5), Dialog D7</dd></div></dl></article>

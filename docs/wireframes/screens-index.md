@@ -21,13 +21,13 @@
 | A8. Profile, private view | Accounts | screens/A8-AccountProfile.png | source/AccountProfile.dc.html |
 | A9. Profile, shared view | Accounts | screens/A9-AccountProfileShared.png | source/AccountProfileShared.dc.html |
 | O1. Organization home | Organization | screens/O1-OrgHome.png | source/OrgHome.dc.html |
-| O2. Members and roles | Organization | screens/O2-OrgMembers.png | source/OrgMembers.dc.html |
+| O2. Members | Organization | screens/O2-OrgMembers.png | source/OrgMembers.dc.html |
 | O3. Policies | Organization | screens/O3-OrgPolicies.png | source/OrgPolicies.dc.html |
 | O4. Terminology and role titles | Organization | screens/O4-OrgTerms.png | source/OrgTerms.dc.html |
 | O5. Support access | Organization | screens/O5-OrgSupport.png | source/OrgSupport.dc.html |
 | O6. Support sessions, for the System Administrator | Organization | screens/O6-SupportOrgs.png | source/SupportOrgs.dc.html |
 | O7. Inside a support session | Organization | screens/O7-SupportSession.png | source/SupportSession.dc.html |
-| O8. Organization officers | Organization | screens/O8-OrgOfficers.png | source/OrgOfficers.dc.html |
+| O8. Officers | Organization | screens/O8-OrgOfficers.png | source/OrgOfficers.dc.html |
 | S1. Create event | Event setup | screens/S1-SetupEvent.png | source/SetupEvent.dc.html |
 | S2. Event board | Event setup | screens/S2-SetupBoard.png | source/SetupBoard.dc.html |
 | S3. Create station | Event setup | screens/S3-SetupStation.png | source/SetupStation.dc.html |
@@ -81,10 +81,10 @@ Drawn 390 pixels wide (spec section 12). Each uses the same source file as its l
 | A8. Profile, private view | screens/A8-AccountProfile-phone.png |
 | A9. Profile, shared view | screens/A9-AccountProfileShared-phone.png |
 | O1. Organization home | screens/O1-OrgHome-phone.png |
-| O2. Members and roles | screens/O2-OrgMembers-phone.png |
+| O2. Members | screens/O2-OrgMembers-phone.png |
 | O3. Policies | screens/O3-OrgPolicies-phone.png |
 | O4. Terminology and role titles | screens/O4-OrgTerms-phone.png |
 | O5. Support access | screens/O5-OrgSupport-phone.png |
 | O6. Support sessions, for the System Administrator | screens/O6-SupportOrgs-phone.png |
 | O7. Inside a support session | screens/O7-SupportSession-phone.png |
-| O8. Organization officers | screens/O8-OrgOfficers-phone.png |
+| O8. Officers | screens/O8-OrgOfficers-phone.png |
