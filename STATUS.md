@@ -1,6 +1,6 @@
 # PhoenixEvent: status
 
-As of December 11, 2026, at commit 8b3d74a.
+As of December 24, 2026, at commit ffb6222.
 
 This is the one place the status is written. The specification says what
 PhoenixEvent is and holds every ruling. `README.md` says how to run it. This
@@ -12,8 +12,7 @@ brought up to date in every commit that changes any of those.
 The core path of the first release is built: an organization creates an
 event, forms its board, people register and are approved, and they sign up
 for stations. It is live on the shared droplet with test data. What remains
-for the first release is the owner's test of the newest work, one deploy, and
-specification v1.10.
+for the first release is the owner's test of the newest work and one deploy.
 
 ## By roadmap phase
 
@@ -37,7 +36,7 @@ specification v1.10.
 | Organization home (O1), Members (O2), Officers (O8), Change roles (D5), E3 | a6b64a3 | November 1, 2026 | Yes |
 | Members (O2): roles shown event by event | 2ad0d14 | December 3, 2026 | Yes |
 | Policies (O3); Create, Edit and Delete event (S1) | de2f099 | November 30, 2026 | Yes |
-| Event board (S7, S8), Appoint board member (D1), Removals, Deputy Board Chair, Replace chair (D2) for the Event Chair | de2f099, b4e79d0 | To confirm (Waiting for the owner, 4) | Yes |
+| Event board (S7, S8), Appoint board member (D1), Removals, Deputy Board Chair, Replace chair (D2) for the Event Chair | de2f099, b4e79d0 | To confirm (Waiting for the owner, 3) | Yes |
 | Event page (screen 1) | fbb43c8 | November 30, 2026 | Yes |
 | Stations (feature 7) | e15c1bf | November 30, 2026 | Yes |
 | Register for event, Approval queue (S4), My registrations, Event participants (feature 6) | e15c1bf | December 2 and 3, 2026 | Yes |
@@ -70,16 +69,13 @@ tested every element of Phase 3 except registration.
 1. **His test.** Invitations (D6); Themes (C5); resigning a seat, Replace
    chair (D2) for a Station Chair and filling an open Station Chair seat.
 2. **His word to deploy.** 8b3d74a, which carries migration 000015.
-3. **Specification v1.10.** The draft in `docs/drafts/` holds the rulings
-   since November 6, 2026 and waits to go through the claude.ai project.
-   `docs/specification/` is at v1.09.
-4. **To confirm.** Whether his tests of November 30, 2026 covered the Event
+3. **To confirm.** Whether his tests of November 30, 2026 covered the Event
    board, Removals and the Deputy Board Chair. An earlier record had them as
    not yet tested, and his test of Appoint board member (D1) and Replace chair
    (D2) for the Event Chair had been put off until after the review below.
-5. **The review of Replace chair (D2) for the Event Chair,** which he set for
+4. **The review of Replace chair (D2) for the Event Chair,** which he set for
    November 20, 2026. No outcome is recorded.
-6. **Officers (O8) shows roles set to Private,** for the time being, by his
+5. **Officers (O8) shows roles set to Private,** for the time being, by his
    ruling of November 1, 2026. Revisit after review.
 
 ## Yet to build
