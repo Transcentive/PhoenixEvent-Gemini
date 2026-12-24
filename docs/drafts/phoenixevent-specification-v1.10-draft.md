@@ -1518,7 +1518,7 @@ These add to the phases of the roadmap in section 16. No durations are assigned.
 
 **Visual roadmap.** The roadmap is displayed as a timeline, a dependency diagram, progress charts and phase descriptions at https://claude.ai/artifact/KVzDxND3nxjtcqe1NDrYHz. That page and this section describe the same roadmap. The timeline shows order only, because no dates are set.
 
-**The phases in order, with status as of October 9, 2026.**
+**The phases in order, with status as of December 11, 2026.**
 
 | Phase | Name | Depends on | Status |
 | --- | --- | --- | --- |
@@ -1527,10 +1527,10 @@ These add to the phases of the roadmap in section 16. No durations are assigned.
 | Design | Governance screens G1 to G5 | Design system | Complete, drawn from the model in section 5A, which the owner approved |
 | Design | Support access screens O5 to O7 | Design system | Complete, drawn from the rule in section 7A |
 | 0 | Resolve foundational decisions | Nothing | In progress. Every decision the first release needs is settled (16B.3), so Phase 1 can start. |
-| 1 | Repository and development foundation | Phase 0 | Built and run on the development Mac; not deployed |
-| 2 | Accounts, organization context, and RBAC | Phase 1 | Every first-release feature built: organizations and sign-in (A1 to A7, E1, E2) tested by the owner on October 22, 2026; the profile (A8, A9) on October 27, 2026; organization roles (O1, O2, O8, D5, E3) on November 1, 2026. Tests for the exit refuse access across organizations at every signed-in route, for links in emails and for sessions moved to another organization's address; files are tested when files exist. Not deployed |
-| 3 | Events, boards, stations, and registration | Phase 2 and screens G1 to G5 | Yet to start |
-| 4 | Public pages, announcements, media, and themes | Phase 3 | Yet to start |
+| 1 | Repository and development foundation | Phase 0 | Complete. Built October 11, 2026; live on the shared droplet since December 1, 2026 |
+| 2 | Accounts, organization context, and RBAC | Phase 1 | Every first-release feature built: organizations and sign-in (A1 to A7, E1, E2) tested by the owner on October 22, 2026; the profile (A8, A9) on October 27, 2026; organization roles (O1, O2, O8, D5, E3) on November 1, 2026. Tests for the exit refuse access across organizations at every signed-in route, for links in emails and for sessions moved to another organization's address; files are tested when files exist. Live on the shared droplet since December 1, 2026 |
+| 3 | Events, boards, stations, and registration | Phase 2 and screens G1 to G5 | In progress. Built: Policies (O3), Create event (S1), the Event board (S7, S8, D1, D2), stations, Register for event with the Approval queue (S4), invitations (D6) and Join a station with approval (screens 7, 8, 9). `STATUS.md` in the repository records the owner's tests and what is deployed |
+| 4 | Public pages, announcements, media, and themes | Phase 3 | In progress. Themes (C5) built November 30, 2026; the rest yet to start |
 | 5 | Organization payment and individual payment | Phase 2 | Yet to start |
 | 6 | Optional chat | Phases 3 and 5 | Yet to start |
 | 7 | Release validation and direct deployment | Phases 4 and 6 | Yet to start |
